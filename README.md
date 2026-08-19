@@ -5,7 +5,7 @@ Numerical datasets in ASCII format for "Mixed Quantum/Classical Theory for Fine-
 
 * **Format:** Plain-text ASCII (`.txt`), space-delimited columns.
 * **Energy Units:** Collision energies are provided in cm⁻¹.
-* **Cross Section Units:** Given in Å² (or atomic units, $a_0^2$).
+* **Cross Section Units:** Given in Å².
 * **Headers:** Comment lines starting with `#` indicate the Quantum numbers/states.
 
 ## Usage
